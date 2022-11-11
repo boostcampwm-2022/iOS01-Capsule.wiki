@@ -1,11 +1,10 @@
-## 백로그 🧾
-- [백로그](https://atom-pram-658.notion.site/d369f0a264934e5084881cf3ff2735e1)
+## 추억을 공간에 담다
 
-## 그라운드 룰 📖
-- [그라운드 룰](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#%EC%B6%9C%ED%87%B4%EA%B7%BC)
+## 팀원
+|`S004` 김민중|`S019` 박영준|`S049` 장재훈|`S060` 홍지수|
+|---|---|---|---|
+|<a href="https://avatars.githubusercontent.com/u/77015330?v=4" width="100" style="border-radius:50%"></a>|<a href="https://avatars.githubusercontent.com/u/65703011?v=4" width="32" style="border-radius:50%"/></a>|<a href="https://avatars.githubusercontent.com/u/55919701?v=4" width="32" style="border-radius:50%"/></a>|<a href="https://avatars.githubusercontent.com/u/96896873?v=4" width="32" style="border-radius:50%"/></a>|
 
-## 1일 1코테 챌린지 💻
-- [1일 1코테 현황](https://atom-pram-658.notion.site/1-1-6953860a164c4bada65771f2cca9c702)
 
 ## 데일리 스크럼 📅
 
