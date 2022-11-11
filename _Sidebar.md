@@ -1,16 +1,16 @@
 # 공간캡슐 Wiki
 
 ## 회의
-- [데일리 스크럼]()
+- [1주차 데일리 스크럼](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [주간 스프린트]()
 
 ## 그라운드 룰
-- [오피스 룰]()
-- [Github 룰]()
+- [오피스 룰](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- [Github 룰](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/Commit-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 프로젝트
 - [백로그](https://atom-pram-658.notion.site/d369f0a264934e5084881cf3ff2735e1)
-- [디자인]()
+- [디자인](https://www.figma.com/file/YwaNiUE96rBMVXcvPBuFdK/%EC%BA%A1%EC%8A%90?node-id=0%3A1&t=e8OSIb8HjGHry6id-1)
 - [기술 스택]()
 - [산출물]()
 
