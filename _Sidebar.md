@@ -4,7 +4,7 @@
 - [백로그](https://atom-pram-658.notion.site/d369f0a264934e5084881cf3ff2735e1)
 - [디자인](https://www.figma.com/file/YwaNiUE96rBMVXcvPBuFdK/%EC%BA%A1%EC%8A%90?node-id=0%3A1&t=e8OSIb8HjGHry6id-1)
 - [기술 스택]()
-- [산출물]()
+- [산출물](https://atom-pram-658.notion.site/9129e13b6ed4413f98f4656e20a67a73)
 
 ## 회의
 - [1주차 데일리 스크럼](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
