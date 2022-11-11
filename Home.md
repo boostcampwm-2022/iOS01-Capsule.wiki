@@ -3,7 +3,7 @@
 ## 팀원
 |`S004` 김민중|`S019` 박영준|`S049` 장재훈|`S060` 홍지수|
 |---|---|---|---|
-|<a href="https://avatars.githubusercontent.com/u/77015330?v=4" width="100" style="border-radius:50%"></a>|<a href="https://avatars.githubusercontent.com/u/65703011?v=4" width="32" style="border-radius:50%"/></a>|<a href="https://avatars.githubusercontent.com/u/55919701?v=4" width="32" style="border-radius:50%"/></a>|<a href="https://avatars.githubusercontent.com/u/96896873?v=4" width="32" style="border-radius:50%"/></a>|
+|<a href="https://github.com/solbat"><img src="https://avatars.githubusercontent.com/u/77015330?v=4" width="100" style="border-radius:50%"></a>|<a href="https://github.com/pyj9738"><img src="https://avatars.githubusercontent.com/u/65703011?v=4" width="100" style="border-radius:50%"/></a>|<a href="https://github.com/trumanfromkorea"><img src="https://avatars.githubusercontent.com/u/55919701?v=4" width="100" style="border-radius:50%"/></a>|<a href="https://github.com/hongpower"><img src="https://avatars.githubusercontent.com/u/96896873?v=4" width="100" style="border-radius:50%"/></a>|
 
 
 ## 데일리 스크럼 📅
