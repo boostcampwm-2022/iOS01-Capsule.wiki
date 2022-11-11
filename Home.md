@@ -1,4 +1,4 @@
-## 추억을 공간에 담다
+<img src="https://user-images.githubusercontent.com/55919701/201247800-9a481bc6-7fec-4d4a-98d7-0b77afc15d7f.png" width="300" style="border-radius:50%">
 
 ## 팀원
 |`S004` 김민중|`S019` 박영준|`S049` 장재훈|`S060` 홍지수|
