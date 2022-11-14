@@ -1,18 +1,21 @@
 <img src="https://user-images.githubusercontent.com/55919701/201247800-9a481bc6-7fec-4d4a-98d7-0b77afc15d7f.png" width="300" style="border-radius:50%">
 
-## 팀원
-|`S004` 김민중|`S019` 박영준|`S049` 장재훈|`S060` 홍지수|
+## 👩‍👩‍👧‍👦 개발 팀 소개
+
+### iOS01-부기온앤온
+
+|S004 김민중|S019 박영준|S049 장재훈|S060 홍지수|
 |---|---|---|---|
 |<a href="https://github.com/solbat"><img src="https://avatars.githubusercontent.com/u/77015330?v=4" width="200" style="border-radius:50%"></a>|<a href="https://github.com/pyj9748"><img src="https://avatars.githubusercontent.com/u/65703011?v=4" width="200" style="border-radius:50%"/></a>|<a href="https://github.com/trumanfromkorea"><img src="https://avatars.githubusercontent.com/u/55919701?v=4" width="200" style="border-radius:50%"/></a>|<a href="https://github.com/hongpower"><img src="https://avatars.githubusercontent.com/u/96896873?v=4" width="200" style="border-radius:50%"/></a>|
 
 
-## 데일리 스크럼 📅
+## 📅 데일리 스크럼
 
-|  | `Day1` | `Day2` | `Day3` | `Day4` | `Day5` |
+|  | **Day1** | **Day2** | **Day3** | **Day4** | **Day5** |
 |---|:---:|:---:|:---:|:---:|:---:|
-| `Week1` |  | [🔗](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#118-%ED%99%94) | [🔗](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#119-%EC%88%98) | [🔗](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#1110-%EB%AA%A9) | [🔗](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#1111-%EA%B8%88) | 
-| `Week2` |  |  |  |  |  |
-| `Week3` |  |  |  |  |  |
-| `Week4` |  |  |  |  |  |
-| `Week5` |  |  |  |  |  |
-| `Week6` |  |  |  |  |  |
+| **Week1** |  | [🔗](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#118-%ED%99%94) | [🔗](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#119-%EC%88%98) | [🔗](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#1110-%EB%AA%A9) | [🔗](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#1111-%EA%B8%88) | 
+| **Week2** |  |  |  |  |  |
+| **Week3** |  |  |  |  |  |
+| **Week4** |  |  |  |  |  |
+| **Week5** |  |  |  |  |  |
+| **Week6** |  |  |  |  |  |
