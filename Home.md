@@ -9,7 +9,7 @@
 |<a href="https://github.com/solbat"><img src="https://avatars.githubusercontent.com/u/77015330?v=4" width="200" style="border-radius:50%"></a>|<a href="https://github.com/pyj9748"><img src="https://avatars.githubusercontent.com/u/65703011?v=4" width="200" style="border-radius:50%"/></a>|<a href="https://github.com/trumanfromkorea"><img src="https://avatars.githubusercontent.com/u/55919701?v=4" width="200" style="border-radius:50%"/></a>|<a href="https://github.com/hongpower"><img src="https://avatars.githubusercontent.com/u/96896873?v=4" width="200" style="border-radius:50%"/></a>|
 
 
-## 📅 데일리 스크럼
+## 📅 회의록
 
 |  | **스프린트** | **Day1** | **Day2** | **Day3** | **Day4** | **Day5** | **주간 회고** |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
