@@ -9,7 +9,7 @@
 
 ----------------------------------------
 
-### 그라운드 룰
+### ⚖️ 그라운드 룰
 - [오피스 룰](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/%EC%98%A4%ED%94%BC%EC%8A%A4-%EB%A3%B0)
 - [GitHub 룰](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/GitHub-%EB%A3%B0)
 
