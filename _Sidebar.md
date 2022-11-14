@@ -7,7 +7,7 @@
 - [산출물](https://atom-pram-658.notion.site/9129e13b6ed4413f98f4656e20a67a73)
 
 ## 그라운드 룰
-- [오피스 룰](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- [오피스 룰](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/%EC%98%A4%ED%94%BC%EC%8A%A4-%EB%A3%B0)
 - [GitHub 룰](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/Commit-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 회의
