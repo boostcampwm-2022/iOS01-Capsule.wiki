@@ -1,6 +1,6 @@
 <img src="https://user-images.githubusercontent.com/55919701/201247800-9a481bc6-7fec-4d4a-98d7-0b77afc15d7f.png" width="300" style="border-radius:50%">
 
-## 👩‍👩‍👧‍👦 개발 팀 소개
+## 👨‍👨‍👧‍👦 개발 팀 소개
 
 ### iOS01-부기온앤온
 
