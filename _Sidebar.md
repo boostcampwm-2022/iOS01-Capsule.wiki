@@ -1,8 +1,6 @@
 # [공간캡슐 Wiki](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki)
 
-----------------------------------------
-
-### 📲 프로젝트
+### 📱 프로젝트
 
 - [백로그](https://atom-pram-658.notion.site/d369f0a264934e5084881cf3ff2735e1)
 - [디자인](https://www.figma.com/file/YwaNiUE96rBMVXcvPBuFdK/%EC%BA%A1%EC%8A%90?node-id=0%3A1&t=e8OSIb8HjGHry6id-1)
