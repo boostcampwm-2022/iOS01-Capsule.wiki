@@ -31,10 +31,10 @@
 
 ----------------------------------------
 
-### 스터디
+### 📚 스터디
 - [1일 1코테](https://atom-pram-658.notion.site/1-1-6953860a164c4bada65771f2cca9c702)
 
 ----------------------------------------
 
-### 발표
+### 🗣 발표
 - [1주차 기획 발표](https://docs.google.com/presentation/d/1Ctrx3svcXKj8Ot3XZsDZOoKoyz1xr1S3/edit#slide=id.p1)
