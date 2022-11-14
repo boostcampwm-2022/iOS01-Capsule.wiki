@@ -13,7 +13,7 @@
 `rename` | 파일 혹은 폴더명을 수정하거나 옮기는 작업만인 경우 |  
 `remove` | 파일 혹은 폴더를 삭제하는 작업만 수행한 경우 |  
 
-- 이슈에 필수로 연결할 항목 <code>feat, fix, design, test</code></li>
+- 이슈에 필수로 연결할 항목 `feat`, `fix`, `design`, `test`
 
 ### 커밋 메세지 형식
 ```
