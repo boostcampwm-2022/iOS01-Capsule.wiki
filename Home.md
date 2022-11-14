@@ -11,7 +11,7 @@
 
 ## 📅 데일리 스크럼
 
-|  | **주간 스프린트** | **Day1** | **Day2** | **Day3** | **Day4** | **Day5** | **주간 회고** |
+|  | **스프린트** | **Day1** | **Day2** | **Day3** | **Day4** | **Day5** | **주간 회고** |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | **Week1** | [🧭 Link](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/1%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8) | [📕 Link]() | [📙 Link](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#118-%ED%99%94) | [📒 Link](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#119-%EC%88%98) | [📗 Link](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#1110-%EB%AA%A9) | [📘 Link](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#1111-%EA%B8%88) | [💬 Link](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0) |
 | **Week2** | [🧭 Link]() | [📕 Link]() | [📙 Link]() | [📒 Link]() | [📗 Link]() | [📘 Link]() | [💬 Link]() |
