@@ -1,3 +1,5 @@
+# GitHub 룰
+
 ## Commit 컨벤션
 
 태그 이름 | 설명 | 상세
@@ -32,4 +34,20 @@ remove | 파일 혹은 폴더를 삭제하는 작업만 수행한 경우 |  
 ```
 
 ## 브랜치 규칙
-
+변형된 Git Flow 모델을 사용한다.
+- master
+    - 항상 배포 버전으로 유지
+- sprint
+    - 주차(스프린트)별 작업사항 백업
+    - 매주 금요일 업데이트
+    - ex) sprint1, sprint2, ...
+- develop
+    - 프로젝트 진행 간 default 브랜치
+    - feature 완성 시 업데이트
+- feature
+    - 기능 구현
+    - develop 으로 PR merge 시 브랜치 삭제
+    - ex) feature_mapView, feature_auth, ...
+    - 분업 시 해당 브랜치에서 분기
+        - ex) feature_mapView_S004, feature_mapView_S049
+    
