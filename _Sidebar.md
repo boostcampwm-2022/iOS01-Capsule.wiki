@@ -39,4 +39,4 @@
 ----------------------------------------
 
 ### 🗣 발표
-- [1주차 기획 발표](https://docs.google.com/presentation/d/1Ctrx3svcXKj8Ot3XZsDZOoKoyz1xr1S3/edit#slide=id.p1)
+- [1주차 기획 발표](https://docs.google.com/presentation/d/1Uc1lBq0XJkFEZpGJSsZEpgmyGGcKxmr2/edit?usp=sharing&ouid=102033441815479931490&rtpof=true&sd=true)
