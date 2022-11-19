@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/55919701/201247800-9a481bc6-7fec-4d4a-98d7-0b77afc15d7f.png" width="300" style="border-radius:50%">
+<img src="https://user-images.githubusercontent.com/77015330/202835652-8a5a1c81-7383-4346-9cd4-9678e631e6ba.png" width="300" style="border-radius:50%">
 
 ## 👨‍👨‍👧‍👦 개발 팀 소개
 
