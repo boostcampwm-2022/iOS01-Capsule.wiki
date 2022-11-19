@@ -1,5 +1,4 @@
 ## Commit 컨벤션
-
 태그 이름 | 설명 | 상세
 -- | -- | --
 `feat` | 새로운 기능 추가 |  
@@ -51,11 +50,7 @@
     - 분업 시 해당 브랜치에서 분기
         - ex) feature_mapView_S004, feature_mapView_S049
 
-## PR 규칙
-
-## 개발
+## PR 룰
 - PR merge 시 최소 1명에게 컨펌받기
     - 2시간 이내 리뷰, merge 까지 진행
     - conflict 발생 시 merge 는 둘이서 같이 진행
-- 화요일 스크럼 이후 코드리뷰 (약 1시간)
-    
