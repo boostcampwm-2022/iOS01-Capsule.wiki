@@ -3,7 +3,7 @@
 ## 👨‍👨‍👧‍👦 개발 팀 소개
 ### iOS01 부기온앤온
 
-[<img src="https://user-images.githubusercontent.com/77015330/202838899-d15f89c3-5551-4557-856f-d9ee42b5ccd1.png" width="300">](https://www.instagram.com/boostcamp_boogie/)
+[<img src="https://user-images.githubusercontent.com/77015330/202841132-9962cec6-f126-4bf1-a4bf-d9cf44784c7e.png" width="300">](https://www.instagram.com/boostcamp_boogie/)
 
 |S004 김민중|S019 박영준|S049 장재훈|S060 홍지수|
 |---|---|---|---|
