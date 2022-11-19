@@ -1,7 +1,7 @@
 <img src="https://user-images.githubusercontent.com/77015330/202835652-8a5a1c81-7383-4346-9cd4-9678e631e6ba.png" width="300">
 
 ## 👨‍👨‍👧‍👦 개발 팀 소개
-### iOS01-부기온앤온
+### iOS01 부기온앤온
 
 [<img src="https://user-images.githubusercontent.com/77015330/202838899-d15f89c3-5551-4557-856f-d9ee42b5ccd1.png" width="300">](https://www.instagram.com/boostcamp_boogie/)
 
