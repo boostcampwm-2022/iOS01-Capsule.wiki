@@ -5,7 +5,7 @@
 - [백로그](https://spacecapsule.notion.site/3b3c9647aad74dc284a449b55062f69b)
 - [디자인](https://www.figma.com/file/YwaNiUE96rBMVXcvPBuFdK/%EC%BA%A1%EC%8A%90?node-id=0%3A1&t=e8OSIb8HjGHry6id-1)
 - [기술 스택]()
-- [산출물](https://www.notion.so/spacecapsule/3feaa20549e34acaaa003fe977849f1a)
+- [산출물](https://spacecapsule.notion.site/3feaa20549e34acaaa003fe977849f1a)
 
 ----------------------------------------
 
