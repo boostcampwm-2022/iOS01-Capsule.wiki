@@ -30,7 +30,7 @@
 #### 주간 회고
 - [1주차](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/1%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0)
 - [2주차](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/2%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0)
-- [3주차]()
+- [3주차](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/3%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0)
 
 ----------------------------------------
 
