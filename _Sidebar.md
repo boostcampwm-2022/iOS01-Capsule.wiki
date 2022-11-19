@@ -2,10 +2,10 @@
 
 ### 📱 프로젝트
 
-- [백로그](https://atom-pram-658.notion.site/d369f0a264934e5084881cf3ff2735e1)
+- [백로그](https://spacecapsule.notion.site/3b3c9647aad74dc284a449b55062f69b)
 - [디자인](https://www.figma.com/file/YwaNiUE96rBMVXcvPBuFdK/%EC%BA%A1%EC%8A%90?node-id=0%3A1&t=e8OSIb8HjGHry6id-1)
 - [기술 스택]()
-- [산출물](https://atom-pram-658.notion.site/9129e13b6ed4413f98f4656e20a67a73)
+- [산출물](https://www.notion.so/spacecapsule/3feaa20549e34acaaa003fe977849f1a)
 
 ----------------------------------------
 
@@ -35,7 +35,7 @@
 ----------------------------------------
 
 ### 📚 스터디
-- [1일 1코테](https://atom-pram-658.notion.site/1-1-6953860a164c4bada65771f2cca9c702)
+- [1일 1코테](https://spacecapsule.notion.site/1-1-256a242f21704b989d4c5714c4586296)
 
 ----------------------------------------
 
