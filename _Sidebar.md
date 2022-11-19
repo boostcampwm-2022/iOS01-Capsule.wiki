@@ -45,4 +45,4 @@
 
 ----------------------------------------
 
-[TODO](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/TODO)
+- [TODO](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/TODO)
