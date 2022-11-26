@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/77015330/204082370-526b4163-fffa-4e35-b2e1-4d5b160cccd7.png" width="300">
+<img src="https://user-images.githubusercontent.com/77015330/204082594-357cce14-0df3-450a-ab7d-0ad4dce34c26.png" width="300">
 
 ## 👨‍👨‍👧‍👦 개발 팀 소개
 ### iOS01 부기온앤온
