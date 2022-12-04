@@ -36,10 +36,6 @@
 변형된 Git Flow 모델을 사용한다.
 - `main`
     - 항상 배포 버전으로 유지
-- `sprint`
-    - 주차(스프린트)별 작업사항 백업
-    - 매주 금요일 업데이트
-    - ex) sprint1, sprint2, ...
 - `develop`
     - 프로젝트 진행 간 default 브랜치
     - feature 완성 시 업데이트
