@@ -49,6 +49,7 @@
 - [2주차 데모 발표](https://docs.google.com/presentation/d/1uiGPiyNpqCqwgJbuoaBVRIqddK0jQ_hf/edit?usp=sharing&ouid=102033441815479931490&rtpof=true&sd=true)
 - [3주차 데모 발표](https://docs.google.com/presentation/d/1149VmWHDBbEKqef1XTmSLSmd-P5c4H-Q/edit?usp=sharing&ouid=102033441815479931490&rtpof=true&sd=true)
 - [4주차 데모 발표](https://docs.google.com/presentation/d/1ZG92_x1qjUvesoW63GyravBA3ksrDY1f/edit?usp=sharing&ouid=102033441815479931490&rtpof=true&sd=true)
+- [5주차 데모 발표](https://docs.google.com/presentation/d/1thVBtr2Ws01SnZuhkcCBACSf0A6lkhIM/edit?usp=sharing&ouid=102033441815479931490&rtpof=true&sd=true)
 
 ----------------------------------------
 
