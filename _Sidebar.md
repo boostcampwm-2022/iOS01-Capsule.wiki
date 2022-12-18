@@ -3,7 +3,6 @@
 ### 📱 프로젝트
 - [디자인](https://www.figma.com/file/YwaNiUE96rBMVXcvPBuFdK/%EC%BA%A1%EC%8A%90?node-id=0%3A1&t=e8OSIb8HjGHry6id-1)
 - [백로그](https://spacecapsule.notion.site/3b3c9647aad74dc284a449b55062f69b)
-- [개발 일정](https://docs.google.com/spreadsheets/d/1ZsWE372CJCnOQuHAR7od4E5_CNen5Ch-/edit?usp=sharing&ouid=102033441815479931490&rtpof=true&sd=true)
 - [기타 산출물](https://spacecapsule.notion.site/3feaa20549e34acaaa003fe977849f1a)
 
 ----------------------------------------
