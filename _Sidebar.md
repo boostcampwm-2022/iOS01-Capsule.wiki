@@ -56,5 +56,3 @@
 - [6주차 데모 발표]()
 
 ----------------------------------------
-
-- [TODO](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki/TODO)
