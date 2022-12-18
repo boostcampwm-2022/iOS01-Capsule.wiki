@@ -1,3 +1,5 @@
+----------------------------------------
+
 # [공간캡슐 Wiki](https://github.com/boostcampwm-2022/iOS01-Capsule/wiki)
 
 ### 📱 프로젝트
